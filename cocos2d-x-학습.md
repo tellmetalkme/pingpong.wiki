@@ -6,3 +6,6 @@
 
 > **프로그래머 가이드**
 * http://www.cocos2d-x.org/programmersguide/index.html#
+
+> **native platform Wiki(클래스 다이어그램 포함)**
+* http://www.cocos2d-x.org/reference/native-cpp/V3.9/index.html#sec1
