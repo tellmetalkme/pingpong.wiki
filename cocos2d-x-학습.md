@@ -11,4 +11,4 @@
 * http://www.cocos2d-x.org/reference/native-cpp/V3.9/index.html#sec1
 
 > ** Cocos2D-x 모바일 저자 인자건님 블로그의 강좌 **
-*http://injakaun.blog.me/220057713284
+* http://injakaun.blog.me/220057713284
