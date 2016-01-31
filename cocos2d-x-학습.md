@@ -14,4 +14,4 @@
 * http://injakaun.blog.me/220057713284
 
 > **Cocos2D-x 클래스 및 메소드 예제 포함(한글)
-http://injakaun.tistory.com/category/Cocos2d-x
+* http://injakaun.tistory.com/category/Cocos2d-x
